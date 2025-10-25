@@ -1,0 +1,13 @@
+
+---
+
+### 📦 Step 5 — Create `requirements.txt`
+
+```txt
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+joblib
+nltk
